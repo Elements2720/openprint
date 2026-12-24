@@ -1,0 +1,35 @@
+name: OpenPrint CI
+
+on:
+  push:
+    branches: [ main, feat/**, fix/** ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run JVM unit & protocol integration tests
+        run: ./gradlew :core:model:test :core:layout:test :protocol:pjl:test :protocol:ipp:test :protocol:transport:test :discovery:network:test :testing:fake-printer:test
+
+      - name: Build Debug APK
+        run: ./gradlew :app:assembleDebug
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: openprint-debug-apk
+          path: app/build/outputs/apk/debug/*.apk

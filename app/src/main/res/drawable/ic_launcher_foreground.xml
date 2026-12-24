@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top input sheet -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M34,24 L74,24 L74,40 L34,40 Z" />
+    <!-- Printer body -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,40 L84,40 C87.3,40 90,42.7 90,46 L90,68 C90,71.3 87.3,74 84,74 L24,74 C20.7,74 18,71.3 18,68 L18,46 C18,42.7 20.7,40 24,40 Z" />
+    <!-- Output printed page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,58 L74,58 L74,84 L34,84 Z" />
+    <!-- Printed text lines -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M41,65 L67,65 L67,68 L41,68 Z M41,72 L61,72 L61,75 L41,75 Z" />
+    <!-- Status LED -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M78,48 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenPrint</string>
+    <string name="print_service_label">OpenPrint (طابعات الشبكة وUSB)</string>
+</resources>
